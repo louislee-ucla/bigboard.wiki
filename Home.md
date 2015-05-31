@@ -10,5 +10,6 @@ On the other hand, the BigBoard.beacon function call runs in every time interval
 Lastly, the BigBoard.postToBoard function that runs periodically loops through the BigBoard.chalkBoard array and prints each not-yet-posted message onto the screen. It marks the message as posted when printed. Because the message array is sorted every time a new element is pushed, the message is believably to be ordered chronologically.
 
 *It is necessary that the forwarding strategy of the /users prefix is set to be broadcast in the NFD router so that the interest to this prefix will be routed to all participants. 
+
 Use this command:
 nfdc set-strategy /users ndn:/localhost/nfd/strategy/broadcast
